@@ -1,0 +1,138 @@
+body {
+    background-color: #ff00ff;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    color: #00ff00;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    height: 100vh;
+    width: 100vw;
+}
+
+header {
+    background-color: #ffff00;
+    text-align: center;
+    padding: 10px;
+    border: 5px solid #ff0000;
+    box-shadow: 0 0 10px #00ffff;
+    position: relative;
+}
+
+h1 {
+    font-size: 2em;
+    text-shadow: 1px 1px #000000, -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000;
+    margin: 0;
+    z-index: 10;
+    position: relative;
+}
+
+header p {
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;
+}
+
+#debt-clock {
+    font-size: 2.5em;
+    color: #ff0000;
+    background-color: #000000;
+    font-weight: bold;
+    margin-top: 5px;
+    z-index: 10;
+    position: relative;
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;
+}
+
+.scattered-images {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.scattered-images img {
+    position: absolute;
+}
+
+.praise-text {
+    text-align: center;
+    padding: 10px;
+    background-color: transparent;
+    border: none;
+    margin: 10px;
+    font-size: 1em;
+    line-height: 1.1;
+    z-index: 10;
+    position: relative;
+}
+
+.praise-text p {
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;
+}
+
+.thrown-text {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.thrown-text span {
+    position: absolute;
+    font-size: 1.5em;
+    color: #ff0000;
+    font-weight: bold;
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;
+    z-index: 10;
+}
+
+.thrown-text span:nth-child(1) { top: 20%; left: 10%; }
+.thrown-text span:nth-child(2) { top: 30%; right: 15%; }
+.thrown-text span:nth-child(3) { top: 50%; left: 20%; }
+.thrown-text span:nth-child(4) { top: 60%; right: 10%; }
+.thrown-text span:nth-child(5) { top: 70%; left: 30%; }
+.thrown-text span:nth-child(6) { top: 40%; right: 20%; }
+.thrown-text span:nth-child(7) { top: 80%; left: 50%; }
+.thrown-text span:nth-child(8) { top: 25%; right: 30%; }
+
+footer {
+    background-color: #000000;
+    color: #ffffff;
+    text-align: center;
+    padding: 5px;
+    font-size: 1.2em;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    z-index: 10;
+}
+
+footer p {
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;
+}
+
+@keyframes flash {
+    0% { opacity: 1; }
+    50% { opacity: 0; }
+    100% { opacity: 1; }
+}
+
+#unmute-btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 20;
+    background-color: #0000ff;
+    color: #ffffff;
+    border: 5px solid #ffff00;
+    font-size: 2em;
+    padding: 20px 40px;
+    cursor: pointer;
+    animation: flash 1s infinite;
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;
+    text-decoration: underline;
+    font-weight: bold;
+}
